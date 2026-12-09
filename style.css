@@ -439,6 +439,15 @@ section { padding: 40px 0; }
 
 .sources li { font-size: 15px; margin-bottom: 8px; }
 
+.article .ai-note {
+  margin-top: 32px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 15px;
+  font-style: italic;
+}
+
 .src-tag {
   display: inline-block;
   font-size: 11px;
